@@ -1,0 +1,1 @@
+export const prediction = 'By Q4 2027, Aave-approved AI agents will underwrite over $1B of stablecoin loans at 75% collateralization, keeping the default rate under 2% by scoring on-chain wallet histories.';
