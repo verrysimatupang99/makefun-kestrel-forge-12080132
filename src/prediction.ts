@@ -1,1 +1,1 @@
-export const prediction = 'By Q4 2027, Aave-approved AI agents will underwrite over $1B of stablecoin loans at 75% collateralization, keeping the default rate under 2% by scoring on-chain wallet histories.';
+export const prediction = 'By December 2027, an autonomous security agent will halt a $500M exploit at a top-10 DeFi protocol and earn a $25M bounty before any human signer can intervene.';
